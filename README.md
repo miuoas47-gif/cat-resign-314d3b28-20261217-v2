@@ -1,8 +1,8 @@
 # The Cat's One-Line Resignation Letter
 
-[![make.fun](https://img.shields.io/badge/make.fun-cat--resign--314d3b28--20261217--v2-blue)](https://make.fun/competitions/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28?ref=6gvkzysc)
-[![Rank](https://img.shields.io/badge/rank-pending-lightgrey)](https://make.fun/competitions/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28?ref=6gvkzysc)
-[![Reward](https://img.shields.io/badge/reward-free_entry-green)](https://make.fun/competitions/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28?ref=6gvkzysc)
+[![make.fun · u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/miuoas47-gif/cat-resign-314d3b28-20261217-v2/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28/miuoas47-gif/cat-resign-314d3b28-20261217-v2/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28)
 
 A house cat formally resigns from living with its human in one coolly polite memo line, treating delayed dinners, unsanitary litter facilities, and unapplauded 6 a.m. vocal briefings as breaches of its employment terms.
 
